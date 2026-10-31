@@ -15,7 +15,7 @@ export const teamMembers: TeamMember[] = [
     grade: '8th Grade',
     school: 'William Hopkins Middle School',
     bio: 'Hello, I am Sanskruth Gopinath. Currently, I am in 8th grade at William Hopkins Middle School in Fremont, CA. I have participated in First Lego League (FLL). I know coding in Scratch, Python, Java, and C++ for Arduino IDE. I have also made the Science Bowl school team in the very competitive William Hopkins Middle School, a national winning school. I also was on the FPS team that got to the state competition part of STEM. My other activities are Science Bowl, Quiz Bowl, Martial arts, Trombone, Scouting, Chess and solving Rubik\u2019s cubes (2x2, 3x3, 4x4, Pyraminx, Twisted 3x3).',
-    skills: ['Scratch', 'Python', 'Java', 'C++', 'Arduino', 'Rubik\u2019s Cubes'],
+    skills: ['Scratch', 'Python', 'Java', 'C++', 'Arduino', 'Science Bowl', 'Quiz Bowl', 'FPS', 'Rubik\u2019s Cubes'],
     achievements: [
       'PVSA Silver (teaching coding to kids, part of Yobea)',
       'National Mathematics bee Semifinalist',
