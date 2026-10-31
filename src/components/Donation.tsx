@@ -48,6 +48,22 @@ export default function Donation() {
                 <Sparkles className="w-3.5 h-3.5 text-maverick-500" />
                 Donations are processed securely through Hack Club Bank.
               </p>
+
+              <div className="mt-6 rounded-xl bg-maverick-500/10 border border-maverick-500/25 p-4">
+                <p className="text-sm font-bold text-maverick-200 leading-relaxed">
+                  If you want to donate with a company match, go to{' '}
+                  <a
+                    href="https://benefity.org"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-maverick-300 underline underline-offset-2 hover:text-maverick-200"
+                  >
+                    benefity.org
+                  </a>{' '}
+                  and search: &ldquo;RoboMavericks (FTC team #36739)&rdquo;. Donate there, not here,
+                  for this donation method.
+                </p>
+              </div>
             </div>
 
             {/* Right: where it goes */}
