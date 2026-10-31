@@ -1,8 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Menu, X, Heart } from 'lucide-react';
 
-const DONATE_URL = 'https://hcb.hackclub.com/donations/start/robomavericks-ftc-team-36739';
-
 const links = [
   { href: '#home', label: 'Home' },
   { href: '#donate', label: 'Support' },
@@ -56,9 +54,7 @@ export default function Navbar() {
         </div>
 
         <a
-          href={DONATE_URL}
-          target="_blank"
-          rel="noopener noreferrer"
+          href="#donate"
           className="hidden md:inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-maverick-500 hover:bg-maverick-400 text-white text-sm font-semibold transition-colors"
         >
           <Heart className="w-4 h-4 fill-white" />
@@ -88,9 +84,7 @@ export default function Navbar() {
               </a>
             ))}
             <a
-              href={DONATE_URL}
-              target="_blank"
-              rel="noopener noreferrer"
+              href="#donate"
               onClick={() => setOpen(false)}
               className="mt-2 inline-flex items-center justify-center gap-2 px-4 py-3 rounded-lg bg-maverick-500 hover:bg-maverick-400 text-white font-semibold transition-colors"
             >
