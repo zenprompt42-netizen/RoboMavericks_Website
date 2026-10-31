@@ -132,12 +132,15 @@ export default function Donation() {
             </p>
 
             <div className="mt-6 flex flex-col-reverse sm:flex-row gap-3">
-              <button
+              <a
+                href="https://benefity.org"
+                target="_blank"
+                rel="noopener noreferrer"
                 onClick={() => setShowWarning(false)}
-                className="flex-1 px-5 py-3 rounded-xl bg-white/5 border border-white/10 text-slate-300 hover:text-white hover:bg-white/10 font-medium text-sm transition-colors"
+                className="flex-1 px-5 py-3 rounded-xl bg-white/5 border border-white/10 text-slate-300 hover:text-white hover:bg-white/10 font-medium text-sm transition-colors text-center"
               >
                 Go to Benefity
-              </button>
+              </a>
               <button
                 onClick={handleProceed}
                 className="flex-1 px-5 py-3 rounded-xl bg-maverick-500 hover:bg-maverick-400 text-white font-semibold text-sm transition-colors inline-flex items-center justify-center gap-2"
