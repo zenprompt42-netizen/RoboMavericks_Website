@@ -33,25 +33,10 @@ export default function Donation() {
                 brings us closer to the competition field.
               </p>
 
-              <a
-                href={DONATE_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-7 inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl bg-maverick-500 hover:bg-maverick-400 text-white font-semibold text-lg transition-all hover:scale-[1.02] hover:shadow-xl hover:shadow-maverick-500/30"
-              >
-                <Heart className="w-5 h-5 fill-white" />
-                Donate Now
-                <ArrowRight className="w-5 h-5" />
-              </a>
-
-              <p className="mt-4 text-xs text-slate-500 flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5 text-maverick-500" />
-                Donations are processed securely through Hack Club Bank.
-              </p>
-
               <div className="mt-6 rounded-xl bg-maverick-500/10 border border-maverick-500/25 p-4">
                 <p className="text-sm font-bold text-maverick-200 leading-relaxed">
-                  If you want to donate with a company match, go to{' '}
+                  If you want to donate with a{' '}
+                  <span className="font-extrabold text-white">company match</span>, go to{' '}
                   <a
                     href="https://benefity.org"
                     target="_blank"
@@ -64,6 +49,22 @@ export default function Donation() {
                   for this donation method.
                 </p>
               </div>
+
+              <a
+                href={DONATE_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-6 inline-flex items-center gap-2.5 px-7 py-3.5 rounded-xl bg-maverick-500 hover:bg-maverick-400 text-white font-semibold text-lg transition-all hover:scale-[1.02] hover:shadow-xl hover:shadow-maverick-500/30"
+              >
+                <Heart className="w-5 h-5 fill-white" />
+                Donate Now
+                <ArrowRight className="w-5 h-5" />
+              </a>
+
+              <p className="mt-4 text-xs text-slate-500 flex items-center gap-1.5">
+                <Sparkles className="w-3.5 h-3.5 text-maverick-500" />
+                Donations are processed securely through Hack Club Bank.
+              </p>
             </div>
 
             {/* Right: where it goes */}
