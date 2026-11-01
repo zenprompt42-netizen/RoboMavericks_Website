@@ -14,7 +14,7 @@ export default function Footer() {
           <div className="relative flex h-14 w-14 items-center justify-center">
             <div className="absolute inset-0 rounded-full bg-maverick-500/45 blur-xl" />
             <img
-              src="/image copy 8.png"
+              src="/image copy 9.png"
               alt="RoboMavericks logo"
               className="relative h-14 w-14 object-contain drop-shadow-[0_0_12px_rgba(255,138,0,0.55)]"
             />
