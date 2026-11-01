@@ -31,7 +31,7 @@ export default function Navbar() {
           <div className="relative">
             <div className="absolute inset-0 bg-maverick-500 blur-lg opacity-70 group-hover:opacity-100 transition-opacity" />
             <img
-              src="/image copy 8.png"
+              src="/image copy 9.png"
               alt="RoboMavericks logo"
               className="relative w-10 h-10 object-contain drop-shadow-[0_0_10px_rgba(255,138,0,0.55)]"
             />
